@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+body {
+	font: 16px/1.2em 'Roboto', Arial, Helvetica, sans-serif;
+	color: #555;
+}
+img {
+	max-width: 100%;
+	height: auto;
+}
+header {
+	background: #B0E0E6;
+}
+.top-menu {
+	display: flex;
+	gap: 20px;
+	justify-content: right;
+	padding: 20px;
+}
+.top-menu li {
+	list-style: none;
+	font-weight: 500;
+}
+.top-menu a:link,
+.top-menu a:visited {
+	color: #008080;	
+	transition: color ease 0.3s;	
+}
+.top-menu a:hover,
+.top-menu a:active {
+	color: #00b3b3;
+	text-decoration: none;
+}
+h1 {
+	margin: 20px 0 50px;
+	font-size: 36px;
+	line-height: 44px;
+}
+h2 {
+	margin: 40px 0 30px;
+	font-size: 28px;
+	line-height: 36px;
+}
+.spa-services {
+	display: grid;
+	gap: 10px;
+	grid-template-columns: repeat(2, 1fr);	 
+}
+.spa-service__text {
+	height: 68px;
+	font-size: 18px;
+	line-height: 24px;
+	font-weight: 700;
+	color: #008080;
+	text-align: center;
+	padding: 10px 0;
+	overflow: hidden;
+}
+.spa-action__text {
+	padding: 20px 0;
+	font-size: 18px;
+	line-height: 26px;
+	font-style: italic;
+}
+.action-font {
+	color: #CD0000;
+}
+.account {
+	text-align: center;
+}
+
+.action_timer {
+	font-size: 24px;
+	line-height: 30px;
+}
+.birthday_block {
+	padding-top: 15px;
+}
+.field_info {
+	font-size: 13px;
+}
+footer {
+	background: #B0E0E6;
+	padding: 50px 0;
+	margin-top: 100px;
+}
+/*------------Media queries---------------*/
+@media (max-width:1199px) {
+	aside {
+		border-top: 1px solid #CCC;
+		padding-top: 20px;
+	}
+}
